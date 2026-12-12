@@ -1,0 +1,24 @@
+{
+  "name": "study-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord study bot: focus timers with VC-verified time tracking, leaderboards, stats and to-do lists. Runs on Vercel + Turso.",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "db:init": "tsx --env-file=.env scripts/init-db.mts",
+    "register": "tsx --env-file=.env scripts/register-commands.mts",
+    "backup": "tsx scripts/backup.mts",
+    "test": "tsx scripts/smoke-test.mts"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
