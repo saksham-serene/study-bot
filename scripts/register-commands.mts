@@ -1,7 +1,7 @@
 // Registers the slash commands with Discord. Run again whenever commands change.
 // With DISCORD_GUILD_ID set, commands appear in that server instantly;
 // without it they are registered globally (can take up to an hour to show).
-import { commands } from '../src/commands/definitions';
+import { commands } from '../src/commands/definitions.js';
 
 const appId = process.env.DISCORD_APP_ID;
 const token = process.env.DISCORD_BOT_TOKEN;

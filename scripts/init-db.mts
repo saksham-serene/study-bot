@@ -1,6 +1,6 @@
 // Creates the database tables (safe to run again; existing data is kept).
 import { readFileSync } from 'node:fs';
-import { db } from '../src/db';
+import { db } from '../src/db.js';
 
 const schema = readFileSync(new URL('../schema.sql', import.meta.url), 'utf8');
 await db().executeMultiple(schema);

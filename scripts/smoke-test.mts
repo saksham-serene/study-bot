@@ -26,11 +26,11 @@ globalThis.fetch = (async (url: string, init?: RequestInit) => {
   throw new Error('Unexpected fetch ' + url);
 }) as typeof fetch;
 
-const { db } = await import('../src/db');
-const { route } = await import('../src/router');
-const { runTick } = await import('../src/sessions');
-const { POST: interactionsPOST } = await import('../api/interactions');
-const { GET: tickGET } = await import('../api/tick');
+const { db } = await import('../src/db.js');
+const { route } = await import('../src/router.js');
+const { runTick } = await import('../src/sessions.js');
+const { POST: interactionsPOST } = await import('../api/interactions.js');
+const { GET: tickGET } = await import('../api/tick.js');
 await db().executeMultiple(readFileSync('schema.sql', 'utf8'));
 
 const G = 'guild1';

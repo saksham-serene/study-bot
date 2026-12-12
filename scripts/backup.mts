@@ -1,7 +1,7 @@
 // Dumps every table to backups/backup-YYYY-MM-DD.json.
 // Run by the weekly GitHub Action; you can also run it locally with `npm run backup`.
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { db } from '../src/db';
+import { db } from '../src/db.js';
 
 const TABLES = ['vc_channels', 'sessions', 'session_participants', 'daily_stats', 'user_totals', 'tasks'];
 
